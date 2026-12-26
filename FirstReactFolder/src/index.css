@@ -1,0 +1,254 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+#navContainer{
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 60px;
+  background-color: #503B3B;
+  border-bottom: 1px #332222 solid;
+}
+
+#navItems{
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+#navItems li a{
+  text-decoration: none;
+  color: #BC9475;
+  font-size: .95rem;
+  font-weight: 300;
+}
+
+#logo{
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-width: 75px;
+  flex-shrink: 0;
+}
+
+#logoCircle{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #BC9475;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #503B3B;
+}
+
+#logoText{
+  position: absolute;
+  right: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #BC9475;
+}
+
+#heroContainer{
+  background-color: #503B3B;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+}
+#heroLeft{
+  width: 50%;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 165px;
+  padding-left: 70px;
+  gap: 10px;
+}
+
+#heroLeft h3{
+  font-size: 1.55rem;
+  font-weight: 300;
+  color: #BC9475;
+}
+
+#heroLeft h1{
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #DDA279;
+  width: 70%;
+  line-height: 1;
+}
+
+#heroLeft p{
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #BC9475;
+  width: 68%;
+  line-height: 1.1;
+  word-spacing: 3px;
+}
+#buttonContainer{
+  height: 9%;
+  width: 50%;
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+#projectButton{
+  border:2px solid #DDA279;
+  border-radius: 12px;
+  height: 100%;
+  width: 40%;
+  background-color: transparent;
+  color: #DDA279;
+  font-size: 1rem;
+  font-weight: 700;
+}
+#getcontactButton{
+  width: 60%;
+  height: auto;
+  border-radius: 10px;
+  border: none;
+  background-color: #DDA279;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #503B3B;
+  overflow: hidden;
+}
+#heroRight{
+  width: 50%;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-end;
+}
+#mainImgContainer{
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 70%;
+  width: 65%;
+  background-color: #6f4e374b;
+  border-top-left-radius: 48%;
+  border-top-right-radius: 48%;
+}
+#mainImg{
+  width: 90%;
+}
+
+#aboutContainer{
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background-color: #503B3B;
+  display: flex;
+}
+#aboutLeft{
+  width: 40%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#aboutLeft ul{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 1.5rem;
+  color: #DDA279;
+}
+#aboutRight{
+  width: 60%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+#aboutRightTop h1{
+  font-size: 2.3rem;
+  color: #DDA279;
+}
+#aboutRightTop p{
+  width: 70%;
+  font-size: 1.2rem;
+  color: #BC9475;
+}
+#techItems{
+  display: flex;
+  width: 50%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  color: #BC9475;
+}
+#aboutRightBottom{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#aboutRightBottom h3{
+  color: #FFBE91;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.projectContainer{
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px;
+  background-color: #503B3B;
+}
+.projectItems{
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(2,50%);
+  grid-template-rows: repeat(2,50%);
+  gap: 10px;
+}
+.mainCard{
+  display: flex;
+  flex-direction: column;
+  background-color: #503B3B;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+.mainCard img{
+  width: 100%;
+  height: 70%;
+  opacity: .2;
+}
+
+
+@media (max-width: 769px) {
+  #heroContainer{
+    flex-direction: column;
+  }
+  #heroRight{
+    width: 100%;
+  }
+  #heroLeft{
+    width: 100%;
+  }
+}
