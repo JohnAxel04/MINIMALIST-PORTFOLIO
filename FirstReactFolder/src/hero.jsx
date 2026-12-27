@@ -10,7 +10,7 @@ function HeroSection(){
                 <p>I'm a second-year IT student. I have experience in web development and basic web design.</p>
                 <div id="buttonContainer">
                     <button id="projectButton">Projects</button>
-                    <button id="getcontactButton">Get my Contact</button>
+                    <button id="getcontactButton" className="btn">Get my Contact</button>
                 </div>
             </div>
             <div id="heroRight">

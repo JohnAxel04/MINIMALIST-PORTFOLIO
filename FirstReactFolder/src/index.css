@@ -116,16 +116,18 @@
   font-size: 1rem;
   font-weight: 700;
 }
-#getcontactButton{
-  width: 60%;
-  height: auto;
-  border-radius: 10px;
-  border: none;
+.btn{
   background-color: #DDA279;
+  border: none;
+  border-radius: 10px;
   font-size: 1rem;
   font-weight: 700;
   color: #503B3B;
   overflow: hidden;
+}
+#getcontactButton{
+  width: 60%;
+  height: auto;
 }
 #heroRight{
   width: 50%;
@@ -181,8 +183,8 @@
   gap: 10px;
 }
 #aboutRightTop h1{
-  font-size: 2.3rem;
   color: #DDA279;
+  margin-bottom: 10px;
 }
 #aboutRightTop p{
   width: 70%;
@@ -214,8 +216,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 100px;
+  padding: 100px 170px;
   background-color: #503B3B;
+  gap: 15px;
+}
+.projectContainer h1{
+  color: #DDA279;
 }
 .projectItems{
   width: 100%;
@@ -223,7 +229,7 @@
   display: grid;
   grid-template-columns: repeat(2,50%);
   grid-template-rows: repeat(2,50%);
-  gap: 10px;
+  gap: 15px;
 }
 .mainCard{
   display: flex;
@@ -236,10 +242,75 @@
 }
 .mainCard img{
   width: 100%;
-  height: 70%;
+  height: 100%;
   opacity: .2;
 }
-
+#contactContainer{
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background-color: #503B3B;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 45px 240px 0 240px;
+  gap: 16px;
+}
+#contactContainer h1{
+  color: #DDA279;
+}
+#inputContainer{
+  width: 100%;
+  height: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+#inputContainerTop{
+  width: 100%;
+  height: 25%;
+  display: grid;
+  grid-template-columns: repeat(2,50%);
+  grid-template-rows: repeat(2,50%);
+  gap: 8px;
+}
+#inputContainerTop input{
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  padding-left: 9px;
+  background-color: #B59B88;
+  color: #503B3B;
+  font-weight: 700;
+}
+textarea{
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 75%;
+  border-radius: 12px;
+  padding: 10px;
+  background-color: #B59B88;
+  color: #503B3B;
+  font-weight: 700;
+}
+#submitBtn{
+  border-radius: 6px;
+  width: 15%;
+  height: 6%;
+}
+#footerContainer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: .9rem;
+  height: 6vh;
+  background-color: rgb(180, 154, 136, 60);
+  color: #503B3B;
+  font-weight: 700;
+}
 
 @media (max-width: 769px) {
   #heroContainer{
