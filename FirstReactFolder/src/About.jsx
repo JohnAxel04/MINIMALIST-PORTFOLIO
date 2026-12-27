@@ -40,7 +40,7 @@ function AboutSection(){
                             <p>CSS</p>
                         </div>
                         <div>
-                            <img src={github} alt="Github" />
+                            <img id='git' src={github} alt="Github" />
                             <p>Github</p>
                         </div>
                     </div>

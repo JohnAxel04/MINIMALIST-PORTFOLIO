@@ -4,7 +4,9 @@
   box-sizing: border-box;
   font-family: "Poppins";
 }
-
+html{
+  scroll-behavior: smooth;
+}
 #navContainer{
   position: fixed;
   z-index: 999;
@@ -24,12 +26,20 @@
 }
 
 #navItems li a{
+  display: inline-block;
   text-decoration: none;
   color: #BC9475;
   font-size: .95rem;
   font-weight: 300;
+  transition: transform .2s ease-out;
 }
-
+#navItems li a:hover{
+  transform: scale(1.1);
+  color: #ffb984;
+}
+#navItems li a:active{
+  color: #fcd7bc;
+}
 #logo{
   display: flex;
   position: relative;
@@ -106,15 +116,34 @@
   gap: 10px;
   margin-top: 12px;
 }
+#getcontactButton a{
+  text-decoration: none;
+  color: #503B3B;
+}
 #projectButton{
   border:2px solid #DDA279;
   border-radius: 12px;
   height: 100%;
   width: 40%;
-  background-color: transparent;
+  background-color: #dda37900;
   color: #DDA279;
   font-size: 1rem;
   font-weight: 700;
+  display: inline-block;
+  transition: transform .25s ease-in;
+}
+#projectButton a{
+  text-decoration: none;
+  color: #DDA279;
+  
+}
+#projectButton:hover{
+  border: none;
+  background-color: #dda379be;
+  transform: scale(1.05);
+}
+#projectButton:hover a{
+  color: #503B3B;
 }
 .btn{
   background-color: #DDA279;
@@ -128,6 +157,18 @@
 #getcontactButton{
   width: 60%;
   height: auto;
+}
+.btn:hover{
+  transform: scale(1.05);
+  border:2px solid #DDA279;
+  background-color: #3b3030c4;
+}
+#getcontactButton:hover a{
+  color: #DDA279;
+}
+#submitBtn:hover{
+  color: #DDA279;
+  transform: scale(1.05);
 }
 #heroRight{
   width: 50%;
@@ -192,12 +233,20 @@
   color: #BC9475;
 }
 #techItems{
-  display: flex;
   width: 50%;
   display: flex;
   justify-content: space-evenly;
   align-items: center;
   color: #BC9475;
+}
+#techItems div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#git{
+  width: 85%;
 }
 #aboutRightBottom{
   display: flex;
@@ -209,7 +258,7 @@
   font-size: 1.1rem;
   font-weight: 400;
 }
-.projectContainer{
+#projectContainer{
   width: 100%;
   height: 100vh;
   height: 100dvh;
@@ -220,7 +269,7 @@
   background-color: #503B3B;
   gap: 15px;
 }
-.projectContainer h1{
+#projectContainer h1{
   color: #DDA279;
 }
 .projectItems{
@@ -253,7 +302,7 @@
   display: flex;
   align-items: center;
   flex-direction: column;
-  padding: 45px 240px 0 240px;
+  padding: 125px 240px 0 240px;
   gap: 16px;
 }
 #contactContainer h1{
@@ -261,12 +310,13 @@
 }
 #inputContainer{
   width: 100%;
-  height: 60%;
+  height: 68%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 15px;
+  margin-top: 10px;
 }
 #inputContainerTop{
   width: 100%;
@@ -277,7 +327,7 @@
   gap: 8px;
 }
 #inputContainerTop input{
-  border-radius: 12px;
+  border-radius: 8px;
   border: none;
   outline: none;
   padding-left: 9px;
@@ -300,6 +350,7 @@ textarea{
   border-radius: 6px;
   width: 15%;
   height: 6%;
+  transition: transform .25s ease-in;
 }
 #footerContainer{
   display: flex;
@@ -307,7 +358,7 @@ textarea{
   align-items: center;
   font-size: .9rem;
   height: 6vh;
-  background-color: rgb(180, 154, 136, 60);
+  background-color: rgb(180, 154, 136, 90);
   color: #503B3B;
   font-weight: 700;
 }

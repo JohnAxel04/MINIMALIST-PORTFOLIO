@@ -4,7 +4,7 @@ import ProjectCard from './projectcard';
 function ProjectSection(){
 
     return(
-        <div className="projectContainer">
+        <div id="projectContainer">
             <h1>My Projects</h1>
             <div className="projectItems">
                 {project.map((item) => (

@@ -16,10 +16,10 @@ function Nav(){
             </div>
             <div>
                 <ul id="navItems">
-                    <li><a href="">HOME</a></li>
-                    <li><a href="">ABOUT</a></li>
-                    <li><a href="">PROJECT</a></li>
-                    <li><a href="">CONTACT</a></li>
+                    <li><a href="#heroContainer">HOME</a></li>
+                    <li><a href="#aboutContainer">ABOUT</a></li>
+                    <li><a href="#projectContainer">PROJECT</a></li>
+                    <li><a href="#contactContainer">CONTACT</a></li>
                 </ul>
             </div>
         </div>

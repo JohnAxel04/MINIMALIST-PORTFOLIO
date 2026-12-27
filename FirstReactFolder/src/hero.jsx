@@ -9,8 +9,8 @@ function HeroSection(){
                 <h1>JOHN AXEL B. DE LEON</h1>
                 <p>I'm a second-year IT student. I have experience in web development and basic web design.</p>
                 <div id="buttonContainer">
-                    <button id="projectButton">Projects</button>
-                    <button id="getcontactButton" className="btn">Get my Contact</button>
+                    <button id="projectButton"><a href="#projectContainer">Projects</a></button>
+                    <button id="getcontactButton" className="btn"><a href="#contactContainer">Get my Contact</a></button>
                 </div>
             </div>
             <div id="heroRight">
